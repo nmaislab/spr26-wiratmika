@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+# regenerable / large; not part of the submission
+data/
+results/
+outputs/
+multirun/
+*.pt
